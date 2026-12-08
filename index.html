@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пудра — каталог косметики</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="wordmark" href="#top">пудра<span>.</span></a>
+      <a class="catalog-link" href="#catalog">Каталог <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="top" class="frame">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Уход и<br><em>макияж</em></h1>
+        <a class="hero-link" href="#catalog">Смотреть каталог <span aria-hidden="true">↘</span></a>
+      </div>
+      <img class="hero-image" alt="" fetchpriority="high">
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">Каталог</h2>
+        <p id="product-count" role="status"></p>
+      </div>
+
+      <div class="controls">
+        <div class="field">
+          <label for="search">Поиск по названию</label>
+          <div class="search-control">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="search" type="search" placeholder="Например, крем" autocomplete="off">
+          </div>
+        </div>
+        <div class="field">
+          <label for="category">Категория</label>
+          <select id="category">
+            <option value="">Все</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort">Сортировка</label>
+          <select id="sort">
+            <option value="">По умолчанию</option>
+            <option value="asc">Сначала дешевле</option>
+            <option value="desc">Сначала дороже</option>
+          </select>
+        </div>
+      </div>
+
+      <ul class="products" id="products"></ul>
+      <p class="empty" id="empty" hidden>Товары не найдены</p>
+    </section>
+  </main>
+</body>
+</html>

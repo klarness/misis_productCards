@@ -1,0 +1,11 @@
+.DS_Store
+._*
+.vscode/
+.idea/
+*.log
+*.zip
+*.pdf
+*.docx
+/images/
+/*.ttf
+/Manrope-LICENSE.txt
